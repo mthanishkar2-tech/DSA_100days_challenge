@@ -1,5 +1,5 @@
 class Solution(object):
-    def numberOfSteps(self, num):
+    def numberOfSteps( self, num ):
         i=0
         while True:
             if( num%2 == 0 and num!=0):
